@@ -1,0 +1,95 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color: #ebf2fa;
+}
+.container{
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h3{
+    color: #427aa1;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+p{
+    text-align: center;
+    font-size: 18px;
+    margin-top: 10px;
+}
+input{
+    height: 50px;
+    width: 400px;
+    border-radius: 10px;
+    border: none;
+    align-items: center;
+    display: flex;
+    margin: 30px;
+}
+input[type="text"] {
+  padding: 8px 12px;
+}
+input::placeholder{
+    padding: 5px;
+    font-size: 16px;
+    font-size: 16px;
+}
+.profile-card{
+    margin-top: 50px;
+    width: 760px;
+    height: 400px;
+    background-color: white;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 15px;
+}
+.img-profile{
+    margin: 20px;
+}
+img{
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 3px solid white;  
+}
+.para-desc{
+    font-size: 24px;
+    color: grey;
+    margin: 2px;
+}
+span{
+    font-size: 40px;
+    color: black;
+    margin: 5px;
+}
+.icons{
+    font-size: 32px;
+    display: flex;
+    padding: 10px;
+    gap: 40px;
+    color: #9aabbf;
+    margin-top: 10px;
+}
+.icon{
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+}
+.icon:hover{
+    color:  #4171a7;
+    transform: translateY(-10px);
+}
+.next{
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    background: #4171a7;
+    border-radius: 4px;
+    font-size: 16px;
+    color: white;
+}
